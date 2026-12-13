@@ -1,0 +1,20 @@
+# Gradle
+.gradle
+build
+.kotlin
+out
+
+# IDE
+.idea
+.vscode
+*.iml
+
+# Compiled artifacts
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Runtime data and logs
+plugins/
+logs/
+*.log

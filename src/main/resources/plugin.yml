@@ -1,0 +1,7 @@
+﻿name: bpvp
+version: ${version}
+main: phonon.pvp.PvpPlugin
+api-version: '1.20'
+description: 战斗标记、进入/脱离提示与战斗退出处决
+softdepend:
+  - Combat
