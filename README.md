@@ -28,3 +28,9 @@
 ## 运行
 
 将 jar 放入服务端 `plugins/`。本插件无指令、无数据文件，战斗状态仅在内存中维护。
+
+## 许可证
+
+本项目采用 [GNU Affero General Public License v3.0](./LICENSE)（AGPL-3.0）许可。
+
+Copyright (C) 2026 ehun151
